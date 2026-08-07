@@ -47,7 +47,7 @@
 
 打包产物位于 `gggg!` 文件夹，运行其中的 `InterviewMagic.exe` 即可：
 
-我会把这玩意也上传
+我会把这玩意传到release里面
 
 
 首次启动会自动在 exe 同目录生成 `config.json`（预置各家模型配置，填入 API Key 即可用）、`history.db`（历史记录）和 `screenshots`（截图）文件夹。**整个文件夹可以整体拷贝到其他 Windows 电脑直接运行**，数据都跟随 exe。
