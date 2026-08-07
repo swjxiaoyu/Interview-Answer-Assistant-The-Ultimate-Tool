@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+config.json
+history.db
+history/
+screenshots/
+data/
+dist/
+build/
+gggg!/
+*.spec
+.pytest_cache/
+.pip-cache/

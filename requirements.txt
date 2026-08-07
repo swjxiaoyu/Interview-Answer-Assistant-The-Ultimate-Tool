@@ -1,0 +1,5 @@
+# 注意：6.11.x 在 Win11 21H2（系统 ICU 68）上会 DLL 加载失败，固定使用 6.8.2
+PySide6==6.8.2
+Pillow>=10.0
+requests>=2.31
+pynput>=1.7
