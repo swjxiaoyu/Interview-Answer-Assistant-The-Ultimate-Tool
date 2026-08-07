@@ -1,3 +1,5 @@
+[English](README_EN.md) | [中文](README.md)
+
 # 面试神秘大法 · Interview Magic
 
 > By Kirishima Sawa

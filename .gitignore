@@ -5,6 +5,7 @@ config.json
 history.db
 history/
 screenshots/
+需求文档.md
 data/
 dist/
 build/
